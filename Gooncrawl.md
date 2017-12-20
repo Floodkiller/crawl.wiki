@@ -4,6 +4,8 @@ Design Philosophy - Whatever the thread wants, whether it's putting in fun shit,
 
 How to join the dev team - :10bux: for design input and requests, or make pull requests for requested features on the features page.  You can also submit whatever other pull requests you want, but it's up to the thread if it gets merged.
 
+Gooncrawl is located under the [Gooncrawl branch of this fork](https://github.com/Floodkiller/crawl/tree/gooncrawl).
+
 See the list of requested features [here](https://github.com/Floodkiller/crawl/wiki/List-of-requested-features).
 
 The wiki has been made.  This wiki will not be kept up to date unless I feel like it, in accordance with the Crawl Wiki Update Schedule Decree of 2013.
