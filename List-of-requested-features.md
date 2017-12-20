@@ -128,7 +128,7 @@ Oka changes???
 ***
 New muts???
 
-*Will take work to implement, so work on designs until one is accepted and I will look into putting it in depending on how complex it gets.
+*Will take work to implement, so work on designs until one has a specific design to be voted upon and I will look into putting it in depending on how complex it gets.
 ***
 Baelfully baaing sheep + Xom interaction
 
