@@ -146,4 +146,8 @@ Virulence/Poison reform
 
 *New spells/reform is hard, so I'll probably put this off till later with a specific design needed.
 ***
-Post angrily at me if I missed something.
+Item Destruction
+
+*I'm being fair and unbiased by including this.  Might take a bit of time to work through and reimplement all systems related to this.
+***
+Post angrily at me if I missed something.  Survey going up soon.
