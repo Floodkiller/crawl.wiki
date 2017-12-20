@@ -122,4 +122,28 @@ Another two things I'd like to see come back are book amnesia and the spellpower
 
 *Dragon call boost should be easy, book amnesia I would have to track down (and I wonder if it could be easier)
 ***
+Oka changes???
+
+*Needs to be more specific about what to be done before starting, and may turn complicated.
+***
+New muts???
+
+*Will take work to implement, so work on designs until one is accepted and I will look into putting it in depending on how complex it gets.
+***
+Baelfully baaing sheep + Xom interaction
+
+*Does this mean bring back normal sheep? Please clarify. Otherwise, should(?) be simple (either to dream sheep or adding back in sheep to do both).
+***
+Missing backgrounds???
+
+*Clarify which backgrounds need to be brought back.  Recent ones (DK) should be relatively easy, old ones (paladins) might need more details to bring up to current version (see mountain dwarf comments)
+***
+Feature Request: Donald
+
+*But he's still in the game.  Do you mean Wiglaf?
+***
+Virulence/Poison reform
+
+*New spells/reform is hard, so I'll probably put this off till later with a specific design needed.
+***
 Post angrily at me if I missed something.
