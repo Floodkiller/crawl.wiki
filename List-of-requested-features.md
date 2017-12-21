@@ -14,4 +14,16 @@ Feature Request: Donald
 
 *But he's still in the game.  Do you mean Wiglaf?
 ***
-Post angrily at me if I missed something.  Survey going up soon.
+Jester class
+
+*I would need to find the April Fool's fork it is located in to see how much work it would take to implement.
+***
+Multi-same slot equips for species
+
+*I would need to look into how Octopodes do it, and it probably won't be easy to adapt.
+***
+New spells
+
+*Need to flesh out specific designs before implementing, and anything that uses an effect not already within the game will take more effort to create.
+***
+Post angrily at me if I missed something.
