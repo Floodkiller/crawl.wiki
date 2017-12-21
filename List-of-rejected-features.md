@@ -1,0 +1,1 @@
+The feature request graveyard for rejected features.  Features here can be requested again later, if thread opinion has changed.
