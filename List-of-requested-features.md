@@ -30,4 +30,12 @@ Bring back Hive
 
 *Can probably look at the Nostalgia branch on how to do this, but will likely take some more work beyond that.  Could also be a timed portal, but that might be equally hard (looking at Desolation instead for an example).
 ***
+Re-Add Repel Missiles spell
+
+*Should be simple
+***
+Add new unique monsters
+
+*Need to have an exact design (stats, dungeon range, abilities, etc.) to have a concise idea for voting/implementing.
+***
 Post angrily at me if I missed something.
