@@ -105,3 +105,19 @@ jiyva becomes a temple god 1
 
 *Simple, need to revise Temple maps/overflow to include Jiyva
 ***
+HAMMERS. Make Yiuf Great Again
+
+*Might take a bit to track down hammer code
+***
+Why are miscasts even still in the game isn't losing your turn and your MP enough punishment
+
+*I could probably rip contam out of miscasts easily, but ripping out miscasts entirely might take some work
+***
+Another two things I'd like to see come back are book amnesia and the spellpower boost to dragon's call while in dragonform
+
+*Dragon call boost should be easy, book amnesia I would have to track down (and I wonder if it could be easier)
+***
+Oka changes???
+
+*Needs to be more specific about what to be done before starting, and may turn complicated.
+***
