@@ -26,4 +26,8 @@ New spells
 
 *Need to flesh out specific designs before implementing, and anything that uses an effect not already within the game will take more effort to create.
 ***
+Bring back Hive
+
+*Can probably look at the Nostalgia branch on how to do this, but will likely take some more work beyond that.  Could also be a timed portal, but that might be equally hard (looking at Desolation instead for an example).
+***
 Post angrily at me if I missed something.
