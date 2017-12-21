@@ -121,3 +121,18 @@ Oka changes???
 
 *Needs to be more specific about what to be done before starting, and may turn complicated.
 ***
+Baelfully baaing sheep + Xom interaction
+
+*Does this mean bring back normal sheep? Please clarify. Otherwise, should(?) be simple (either to dream sheep or adding back in sheep to do both).
+***
+Missing backgrounds???
+
+*Clarify which backgrounds need to be brought back.  Recent ones (DK) should be relatively easy, old ones (paladins) might need more details to bring up to current version (see mountain dwarf comments)
+***
+Virulence/Poison reform
+
+*New spells/reform is hard, so I'll probably put this off till later with a specific design needed.
+***
+Item Destruction
+
+*I'm being fair and unbiased by including this.  Might take a bit of time to work through and reimplement all systems related to this.
