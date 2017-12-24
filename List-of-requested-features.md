@@ -90,4 +90,8 @@ Rework Jiyva
 
 *Needs a good design to decide to rework into.  Will also likely take some work to track down which numbers affect certain aspects of Jiyva to tweak them for minor changes.
 ***
+Bring back Haste spell
+
+*Should be easy to revert
+***
 Post angrily at me if I missed something.
