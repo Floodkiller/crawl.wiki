@@ -94,4 +94,8 @@ Bring back Haste spell
 
 *Should be easy to revert
 ***
+Disc of storms
+
+*Should be a simple revert
+***
 Post angrily at me if I missed something.
