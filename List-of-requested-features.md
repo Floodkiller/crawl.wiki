@@ -98,4 +98,8 @@ Disc of storms
 
 *Should be a simple revert
 ***
+Playable boulder beetles
+
+*This looks like a fuckton of work, especially making a player based boulder ability.  I'll put it on the list anyway.
+***
 Post angrily at me if I missed something.
