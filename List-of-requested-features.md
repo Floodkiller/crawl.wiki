@@ -102,4 +102,8 @@ Playable boulder beetles
 
 *This looks like a fuckton of work, especially making a player based boulder ability.  I'll put it on the list anyway.
 ***
+Add Floodkiller as a unique
+
+*If everyone wants it, I don't mind.  Needs level spawn ranges, stats, abilities, etc.
+***
 Post angrily at me if I missed something.
