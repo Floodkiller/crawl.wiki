@@ -106,4 +106,7 @@ Add Floodkiller as a unique
 
 *If everyone wants it, I don't mind.  Needs level spawn ranges, stats, abilities, etc.
 ***
+Remove XP penalty for summons
+
+*May or may not be difficult, depending on how much any supporting systems have changed since implementing the penalty
 Post angrily at me if I missed something.
