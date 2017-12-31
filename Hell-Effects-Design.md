@@ -1,0 +1,1 @@
+Design/discussion about reworking Hell effects goes here.
