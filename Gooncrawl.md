@@ -6,6 +6,4 @@ How to join the dev team - :10bux: for design input and requests, or make pull r
 
 Gooncrawl is located under the [Gooncrawl branch of this fork](https://github.com/Floodkiller/crawl/tree/gooncrawl).
 
-See the list of requested features [here](https://github.com/Floodkiller/crawl/wiki/List-of-requested-features).
-
 The wiki has been made.  This wiki will not be kept up to date unless I feel like it, in accordance with the Crawl Wiki Update Schedule Decree of 2013.
