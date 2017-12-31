@@ -1,0 +1,1 @@
+Design/discussion about removing SInv from entropy weavers goes here.
