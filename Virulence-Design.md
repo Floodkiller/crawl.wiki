@@ -1,0 +1,1 @@
+Design/discussion about implementing a Virulence spell goes here.
