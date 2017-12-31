@@ -8,4 +8,6 @@ Gooncrawl is located under the [Gooncrawl branch of this fork](https://github.co
 
 Current active surveys are located [here.](https://github.com/Floodkiller/crawl/wiki/Current-Surveys)
 
+Feature requests not yet added to the repository documents are located [here.](https://github.com/Floodkiller/crawl/wiki/List-of-requested-features)
+
 The wiki has been made.  This wiki will not be kept up to date unless I feel like it, in accordance with the Crawl Wiki Update Schedule Decree of 2013.
