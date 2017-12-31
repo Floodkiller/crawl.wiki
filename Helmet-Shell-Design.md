@@ -1,0 +1,1 @@
+Design/discussion about implementing a 'helmet shell' ability for octopodes goes here.
