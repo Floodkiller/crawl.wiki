@@ -4,8 +4,6 @@
 
 [Rods](https://github.com/Floodkiller/crawl/wiki/Rods-Design)
 
-[Permanent Buffs](https://github.com/Floodkiller/crawl/wiki/Permanent-Buff-Design)
-
 [Virulence](https://github.com/Floodkiller/crawl/wiki/Virulence-Design)
 
 [Hell Effects](https://github.com/Floodkiller/crawl/wiki/Hell-Effects-Design)
