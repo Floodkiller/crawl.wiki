@@ -27,3 +27,5 @@
 [Hellcrawl Permanent Buffs](https://github.com/Floodkiller/crawl/wiki/Permanent-Buff-Design)
 
 [Vaults rune lock](https://github.com/Floodkiller/crawl/wiki/Rune-Lock-Design)
+
+[Backgrounds](https://github.com/Floodkiller/crawl/wiki/Backgrounds-Design)
