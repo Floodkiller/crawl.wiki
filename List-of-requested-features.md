@@ -6,4 +6,12 @@ Increase power/reduce timer of XP evokers by number of evokers picked up
 
 *Would need to look into how hard it is to read quantity or add plusses to them
 ***
+Re-add lava orcs and djinni
+
+*Might be lots of work, a lot of that code for both is ancient now.
+***
+Felid mummies for Tomb
+
+*Maybe make a tile variant for one of the types of mummies?  I don't have art skills for this, though.
+***
 Post angrily at me if I missed something.
