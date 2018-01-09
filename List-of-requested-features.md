@@ -14,4 +14,8 @@ Felid mummies for Tomb
 
 *Maybe make a tile variant for one of the types of mummies?  I don't have art skills for this, though.
 ***
+Brands for unarmed attacks
+
+*Need to figure out the approach for doing so, will likely be difficult regardless.
+***
 Post angrily at me if I missed something.
