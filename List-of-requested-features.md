@@ -18,4 +18,16 @@ Brands for unarmed attacks
 
 *Need to figure out the approach for doing so, will likely be difficult regardless.
 ***
+Guarantee a magic (or better) sling for Joseph
+
+*Pretty easy, some uniques already have a chance/guarantee to copy the code from
+***
+Replace large rocks with cannonballs
+
+*Easy rename/reflavoring, but needs a good tile or what's the point
+***
+Replace wand of polymorph with a scroll that hits everything on screen
+
+*I have to figure out if polymorph is a valid mass enchantment type. If it is, super easy; if it isn't, might take a bit of work but probably not too bad.
+***
 Post angrily at me if I missed something.
