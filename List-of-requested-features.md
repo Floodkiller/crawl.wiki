@@ -30,4 +30,8 @@ Replace wand of polymorph with a scroll that hits everything on screen
 
 *I have to figure out if polymorph is a valid mass enchantment type. If it is, super easy; if it isn't, might take a bit of work but probably not too bad.
 ***
+Put Battlesphere back in Cj starter book
+
+*Super easy to move spells around between books, 5 minute change tops.
+***
 Post angrily at me if I missed something.
