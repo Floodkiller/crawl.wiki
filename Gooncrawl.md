@@ -4,7 +4,9 @@ Design Philosophy - Whatever the thread wants, whether it's putting in fun shit,
 
 How to join the dev team - :10bux: for design input and requests, or make pull requests for requested features on the features page.  You can also submit whatever other pull requests you want, but it's up to the thread if it gets merged.
 
-Gooncrawl is located under the [Gooncrawl branch of this fork](https://github.com/Floodkiller/crawl/tree/gooncrawl).
+Gooncrawl (trunk) is located under the [Gooncrawl branch of this fork](https://github.com/Floodkiller/crawl/tree/gooncrawl).  Save compatibility is not performed, so saves may break between commits.  Do not update unless you are starting a fresh game.
+
+Gooncrawl (stable) is located under the [gooncrawl_stable branch of this fork](https://github.com/Floodkiller/crawl/tree/gooncrawl_stable).  Gooncrawl stable will only be updated on stable releases.  Save compatibility is still not performed, but the time between stable versions should be significant enough to not need to worry about saves breaking.
 
 Current active surveys are located [here.](https://github.com/Floodkiller/crawl/wiki/Current-Surveys)
 
