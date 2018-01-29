@@ -8,6 +8,8 @@ Gooncrawl (trunk) is located under the [Gooncrawl branch of this fork](https://g
 
 Gooncrawl (stable) is located under the [gooncrawl_stable branch of this fork](https://github.com/Floodkiller/crawl/tree/gooncrawl_stable).  Gooncrawl stable will only be updated on stable releases.  Save compatibility is still not performed, but the time between stable versions should be significant enough to not need to worry about saves breaking.
 
+Gooncrawl is also being hosted [on CPO for Webtiles](https://crawl.project357.org/play/dcss-web-gooncrawl).  Thanks, chequers!
+
 Current active surveys are located [here.](https://github.com/Floodkiller/crawl/wiki/Current-Surveys)
 
 Feature requests not yet added to the repository documents are located [here.](https://github.com/Floodkiller/crawl/wiki/List-of-requested-features)
